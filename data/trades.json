@@ -77,16 +77,20 @@
         "team": "SSG",
         "jersey_number": "29",
         "quantity": 1,
-        "card_type": "분류 미확인",
-        "card_id": "P08-01"
+        "card_type": "노멀",
+        "card_id": "P08-01",
+        "product_series": "2026 KBO 오피셜 컬렉션 카드",
+        "package_color": "노란색"
       },
       {
         "player": "조형우",
         "team": "SSG",
         "jersey_number": "20",
         "quantity": 1,
-        "card_type": "분류 미확인",
-        "card_id": "P08-02"
+        "card_type": "노멀",
+        "card_id": "P08-02",
+        "product_series": "2026 KBO 오피셜 컬렉션 카드",
+        "package_color": "노란색"
       }
     ],
     "status": "confirmed",
