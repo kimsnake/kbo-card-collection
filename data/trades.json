@@ -56,5 +56,40 @@
     ],
     "status": "confirmed",
     "note": "실제 교환 기록."
+  },
+  {
+    "id": "T-20261201-01",
+    "date": "2026-12-01",
+    "transaction_type": "교환",
+    "given": [
+      {
+        "player": "곽빈",
+        "team": "두산",
+        "jersey_number": "47",
+        "quantity": 1,
+        "card_type": "노멀",
+        "card_id": "P04-02"
+      }
+    ],
+    "received": [
+      {
+        "player": "김광현",
+        "team": "SSG",
+        "jersey_number": "29",
+        "quantity": 1,
+        "card_type": "분류 미확인",
+        "card_id": "P08-01"
+      },
+      {
+        "player": "조형우",
+        "team": "SSG",
+        "jersey_number": "20",
+        "quantity": 1,
+        "card_type": "분류 미확인",
+        "card_id": "P08-02"
+      }
+    ],
+    "status": "confirmed",
+    "note": "사용자 진술: 12월 1일 곽빈 47번을 김광현 29번, 조형우 20번과 교환. 수령 카드 사진 9254.jpg 확인."
   }
 ]
