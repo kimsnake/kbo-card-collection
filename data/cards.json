@@ -598,25 +598,29 @@
     "player": "김광현",
     "team": "SSG",
     "jersey_number": "29",
-    "card_type": "분류 미확인",
+    "card_type": "노멀",
     "status": "보유",
     "image": "images/p08-01.jpg",
-    "verification": "2026-12-15 업로드된 9254.jpg 사진으로 선수명과 오른쪽 금색 이름 띠 확인. 카드 종류는 공식 분류 확인 전까지 미확인.",
+    "verification": "사용자 확인: 노란색 패키지 노멀 카드. 사진으로 이름과 번호 확인.",
     "acquired_at": "2026-12-01",
     "acquisition": "교환 수령",
-    "design_note": "오른쪽 금색 세로 이름 띠"
+    "design_note": "오른쪽 금색 세로 이름 띠",
+    "product_series": "2026 KBO 오피셜 컬렉션 카드",
+    "package_color": "노란색"
   },
   {
     "id": "P08-02",
     "player": "조형우",
     "team": "SSG",
     "jersey_number": "20",
-    "card_type": "분류 미확인",
+    "card_type": "노멀",
     "status": "보유",
     "image": "images/p08-02.jpg",
-    "verification": "2026-12-15 업로드된 9254.jpg 사진으로 선수명과 오른쪽 금색 이름 띠 확인. 카드 종류는 공식 분류 확인 전까지 미확인.",
+    "verification": "사용자 확인: 노란색 패키지 노멀 카드. 사진으로 이름과 번호 확인.",
     "acquired_at": "2026-12-01",
     "acquisition": "교환 수령",
-    "design_note": "오른쪽 금색 세로 이름 띠"
+    "design_note": "오른쪽 금색 세로 이름 띠",
+    "product_series": "2026 KBO 오피셜 컬렉션 카드",
+    "package_color": "노란색"
   }
 ]
